@@ -4,6 +4,6 @@ Paper plugin (26.3, Java 25) สำหรับ **อุ้ม / แบก / ข
 
 - ต้องได้รับการยินยอมก่อนเสมอ และคนถูกอุ้มดิ้นหลุดได้
 - มีระบบป้องกัน: combat tag, WorldGuard flags, กันลักพาตัวผ่าน teleport, กันสถานะค้าง
-- ไม่มี OrionRP ก็ใช้ได้ (ท่า vanilla)
+- ไม่มี OrionRP ก็ใช้ได้ (ท่า vanilla) — ภาพเลือกต่อผู้ชม: ไม่โหลด pack หรือเป็น Bedrock (Geyser) เห็นแบบ vanilla
 
 สถานะ: **วางแผน** — ดู [plan.md](plan.md)
